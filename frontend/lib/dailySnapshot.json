@@ -3410,6 +3410,59 @@
      "go"
     ]
    }
+  },
+  "2026-12-27": {
+   "2022_13_JAX_DET-428": {
+    "recommendation": "go",
+    "values": {
+     "go": 0.289874,
+     "punt": 0.245928,
+     "fg": 0.263549
+    },
+    "best": [
+     "go"
+    ]
+   },
+   "2022_09_BAL_NO-293": {
+    "recommendation": "punt",
+    "values": {
+     "go": 0.464179,
+     "punt": 0.528905
+    },
+    "best": [
+     "punt"
+    ]
+   },
+   "2022_10_MIN_BUF-3812": {
+    "recommendation": "punt",
+    "values": {
+     "go": 0.730413,
+     "punt": 0.766439
+    },
+    "best": [
+     "punt"
+    ]
+   },
+   "2022_01_JAX_WAS-2700": {
+    "recommendation": "go",
+    "values": {
+     "go": 0.716938,
+     "punt": 0.678611
+    },
+    "best": [
+     "go"
+    ]
+   },
+   "2022_18_CAR_NO-2350": {
+    "recommendation": "go",
+    "values": {
+     "go": 0.479679,
+     "punt": 0.421079
+    },
+    "best": [
+     "go"
+    ]
+   }
   }
  }
 }
