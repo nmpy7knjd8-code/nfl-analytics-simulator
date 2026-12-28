@@ -3463,6 +3463,114 @@
      "go"
     ]
    }
+  },
+  "2026-12-28": {
+   "2022_02_HOU_DEN-325": {
+    "recommendation": "punt",
+    "values": {
+     "go": 0.541856,
+     "punt": 0.585567
+    },
+    "best": [
+     "punt"
+    ]
+   },
+   "2022_14_KC_DEN-3707": {
+    "recommendation": "go",
+    "values": {
+     "go": 0.823482,
+     "punt": 0.780533
+    },
+    "best": [
+     "go"
+    ]
+   },
+   "2023_01_TB_MIN-886": {
+    "recommendation": "inconclusive",
+    "values": {
+     "go": 0.638635,
+     "punt": 0.585005,
+     "fg": 0.641366
+    },
+    "best": [
+     "fg"
+    ]
+   },
+   "2022_06_DEN_LAC-3304": {
+    "recommendation": "fg",
+    "values": {
+     "go": 0.525443,
+     "punt": 0.454083,
+     "fg": 0.567028
+    },
+    "best": [
+     "fg"
+    ]
+   },
+   "2022_17_MIN_GB-578": {
+    "recommendation": "go",
+    "values": {
+     "go": 0.71717,
+     "punt": 0.677398,
+     "fg": 0.672468
+    },
+    "best": [
+     "go"
+    ]
+   }
+  },
+  "2026-12-29": {
+   "2022_04_BUF_BAL-2233": {
+    "recommendation": "punt",
+    "values": {
+     "go": 0.764133,
+     "punt": 0.801764
+    },
+    "best": [
+     "punt"
+    ]
+   },
+   "2023_08_TB_BUF-233": {
+    "recommendation": "punt",
+    "values": {
+     "go": 0.377157,
+     "punt": 0.427704
+    },
+    "best": [
+     "punt"
+    ]
+   },
+   "2023_03_DEN_MIA-1582": {
+    "recommendation": "go",
+    "values": {
+     "go": 0.800629,
+     "punt": 0.78552
+    },
+    "best": [
+     "go"
+    ]
+   },
+   "2023_18_NYJ_NE-2957": {
+    "recommendation": "inconclusive",
+    "values": {
+     "go": 0.622046,
+     "punt": 0.615782
+    },
+    "best": [
+     "go"
+    ]
+   },
+   "2023_07_SF_MIN-3845": {
+    "recommendation": "fg",
+    "values": {
+     "go": 0.91329,
+     "punt": 0.897638,
+     "fg": 0.940134
+    },
+    "best": [
+     "fg"
+    ]
+   }
   }
  }
 }
