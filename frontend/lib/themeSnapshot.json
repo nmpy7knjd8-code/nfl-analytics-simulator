@@ -1530,6 +1530,121 @@
      ]
     }
    }
+  },
+  "2026-12-31": {
+   "theme": "marathon",
+   "items": {
+    "2022_16_TB_ARI-350": {
+     "recommendation": "go",
+     "values": {
+      "go": 0.462601,
+      "punt": 0.417445
+     },
+     "best": [
+      "go"
+     ]
+    },
+    "2023_02_KC_JAX-3626": {
+     "recommendation": "go",
+     "values": {
+      "go": 0.771182,
+      "punt": 0.712882,
+      "fg": 0.76091
+     },
+     "best": [
+      "go"
+     ]
+    },
+    "2022_09_LA_TB-3913": {
+     "recommendation": "go",
+     "values": {
+      "go": 0.443346,
+      "punt": 0.322432,
+      "fg": 0.429751
+     },
+     "best": [
+      "go"
+     ]
+    },
+    "2023_18_KC_LAC-1486": {
+     "recommendation": "inconclusive",
+     "values": {
+      "go": 0.71559,
+      "punt": 0.708742
+     },
+     "best": [
+      "go"
+     ]
+    },
+    "2023_17_DET_DAL-2314": {
+     "recommendation": "go",
+     "values": {
+      "go": 0.377797,
+      "punt": 0.296573,
+      "fg": 0.303328
+     },
+     "best": [
+      "go"
+     ]
+    }
+   }
+  },
+  "2027-01-02": {
+   "theme": "playoffs",
+   "items": {
+    "2022_19_MIA_BUF-2020": {
+     "recommendation": "punt",
+     "values": {
+      "go": 0.82005,
+      "punt": 0.83665
+     },
+     "best": [
+      "punt"
+     ]
+    },
+    "2023_20_KC_BUF-652": {
+     "recommendation": "inconclusive",
+     "values": {
+      "go": 0.501126,
+      "punt": 0.43668,
+      "fg": 0.505591
+     },
+     "best": [
+      "fg"
+     ]
+    },
+    "2023_20_TB_DET-1640": {
+     "recommendation": "inconclusive",
+     "values": {
+      "go": 0.320064,
+      "punt": 0.269775,
+      "fg": 0.325052
+     },
+     "best": [
+      "fg"
+     ]
+    },
+    "2023_20_GB_SF-598": {
+     "recommendation": "punt",
+     "values": {
+      "go": 0.372078,
+      "punt": 0.408624
+     },
+     "best": [
+      "punt"
+     ]
+    },
+    "2022_19_NYG_MIN-2481": {
+     "recommendation": "punt",
+     "values": {
+      "go": 0.550123,
+      "punt": 0.597867
+     },
+     "best": [
+      "punt"
+     ]
+    }
+   }
   }
  }
 }
